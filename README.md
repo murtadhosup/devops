@@ -13,5 +13,5 @@
 ```text
 materi-kuliah/
 ├── README.md
-└── *.md
+└── file.pdf
 ```
